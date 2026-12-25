@@ -1,0 +1,1 @@
+"""Rooms & categories domain app."""

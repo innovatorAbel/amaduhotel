@@ -1,0 +1,1 @@
+"""Hotels configuration domain app."""

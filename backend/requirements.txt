@@ -1,0 +1,11 @@
+# Amadu Hotel Digital Platform — Backend Production Dependencies (Python 3.12)
+# Verified installed versions through M3.3.
+# Note: On shared cPanel without C build headers, verify mysqlclient wheel
+# availability; PyMySQL may be used as a fallback if approved during host verification.
+
+Django==5.2.20
+djangorestframework==3.16.1
+drf-spectacular==0.30.0
+mysqlclient==2.3.2
+python-dotenv==1.2.4
+tzdata==2026.6
